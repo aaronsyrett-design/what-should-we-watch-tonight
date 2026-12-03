@@ -1412,10 +1412,10 @@
       "id": "youngwarriors",
       "tmdb": "movie/1755857",
       "t": "Young Warriors",
-      "y": null,
+      "y": 2026,
       "k": "Movie",
-      "age": "teen",
-      "cert": null,
+      "age": "kids",
+      "cert": "PG",
       "g": [
         "drama"
       ],
@@ -1432,7 +1432,7 @@
       ],
       "b": "When a mother's sudden mental illness pushes a father and son to their breaking point, ten-year-old Junior refuses to lose hope. Finding strength in friendship, Junior and his friends each…",
       "keywords": [],
-      "poster": null
+      "poster": "https://image.tmdb.org/t/p/w500/8XDAlnBxQwh4Q2k03TJL6sQ6UjT.jpg"
     },
     {
       "id": "youngwash",
@@ -2897,6 +2897,42 @@
         "israeli history"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/bOoztsvrpmIBqLFYK9G5YSGpWxQ.jpg"
+    },
+    {
+      "id": "tmdb-movie-1408207",
+      "tmdb": "movie/1408207",
+      "t": "Zero A.D.: The Birth of Christ",
+      "y": 2026,
+      "k": "Movie",
+      "age": "teen",
+      "cert": "PG-13",
+      "g": [
+        "drama",
+        "thriller",
+        "faith"
+      ],
+      "tags": [
+        "thrill",
+        "faith",
+        "heart"
+      ],
+      "i": 3,
+      "len": "movie",
+      "cast": [
+        "Deva Cassel",
+        "Jamie Ward",
+        "Jim Caviezel",
+        "Sam Worthington"
+      ],
+      "b": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world.",
+      "keywords": [
+        "bethlehem",
+        "religion",
+        "prophet",
+        "virgin mary",
+        "biblical"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/dUeEofJFpp04OjRr2hatZGCFrlR.jpg"
     },
     {
       "id": "tmdb-movie-513042",
